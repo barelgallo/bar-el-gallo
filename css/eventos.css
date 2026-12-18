@@ -1,0 +1,18 @@
+#eventos[hidden],#eventos [hidden],#horario-especial[hidden]{display:none}
+#eventos{background:#151215;color:#fff4e5;padding:30px 4%;text-align:center}
+#eventos h2{color:#f5d69c;font-size:clamp(23px,4vw,36px);margin:0 0 18px}
+#eventos video{display:block;width:min(100%,620px);aspect-ratio:16/9;margin:0 auto 20px;border-radius:12px}
+.eg-lista{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.eg-lista button{display:flex;align-items:center;text-align:left;gap:14px;width:min(100%,460px);background:#292729;border:1px solid #916849;border-radius:12px;color:inherit;padding:12px;font:inherit;cursor:pointer}
+.eg-lista img{width:26%;aspect-ratio:4/5;border-radius:6px}
+.eg-lista span,.eg-lista small,.eg-lista b{display:block;font:15px/1.4 system-ui}
+.eg-lista strong{font:700 21px Georgia;color:#ffe0a2}
+.eg-lista small{font-size:13px;margin:6px 0}
+.eg-lista b,#horario-especial{color:#f7b19c}
+.carta-page #eventos{padding:12px}
+.carta-page #eventos h2,.carta-page .eg-lista small{display:none}
+.carta-page .eg-lista img{width:68px}
+.eg-controles button,.eg-modal button{background:#292729;color:#fff;border:1px solid #c77b67;border-radius:20px;margin:7px 4px 0;padding:7px 14px;cursor:pointer}
+.eg-modal{margin:auto;padding:0;border:0;background:transparent;text-align:right;max-width:96vw;max-height:98vh}
+.eg-modal::backdrop{background:#000d}
+.eg-modal img{display:block;max-height:83vh;max-width:94vw;margin:6px auto}
