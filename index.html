@@ -430,79 +430,211 @@
 </section>
 
 
-    <!-- =====================================================
-         CONTACTO / HORARIOS
-    ====================================================== -->
-    <section class="section section-contact" id="contacto">
+  <!-- =====================================================
+     CONTACTO · HORARIOS · REDES SOCIALES
+===================================================== -->
 
-      <div class="section-container contact-grid">
+<section class="section section-contact" id="contacto">
 
-        <div class="contact-block">
+  <!-- HORARIOS ESPECIALES -->
 
-          <p class="section-eyebrow">
-            Estamos aquí
-          </p>
+  <div class="section-container">
 
-          <h2>
-            CONTACTO
-          </h2>
+    <div id="eg-fiestas" hidden>
 
-          <p>
-            Candeleda · Ávila
-          </p>
+      <h3>✦ Horarios especiales de Navidad y Año Nuevo ✦</h3>
 
-          <p>
-  Teléfono / WhatsApp:
-  <a href="tel:+34600141991"
-     style="color:inherit; font-weight:600; text-decoration:none;">
-    600 14 19 91
-  </a>
-</p>
+      <ul></ul>
 
-        </div>
+    </div>
 
+  </div>
 
-        <div class="contact-block">
+  <!-- CONTROL AUTOMÁTICO DE HORARIOS -->
 
-          <p class="section-eyebrow">
-            Horario 🕐
-          </p>
+  <script>
+  (() => {
 
-          <h2>
-            VEN CUANDO QUIERAS
-          </h2>
+    const box = document.getElementById('eg-fiestas');
 
-          <!-- Horario definitivo -->
-          
-<!-- ===== INICIO · HORARIO ESPECIAL ===== -->
+    const turnos = [
 
-<p>
-  De 12:00 a 00:00.<br>
-  Jueves: cerrado.
+      [
+        '24 dic',
+        'Tardeo de Nochebuena',
+        '12:00 – 20:00',
+        '2026-12-24T20:00'
+      ],
 
-  <span id="horario-especial" hidden>
-    <br><br>
-    🎄 Apertura especial de Navidad
-    <br>
-    Jueves 24 de diciembre
-    <br>
-    12:00 – 20:00 h
-  </span>
-</p>
+      [
+        '25 dic',
+        'El Gallo After Dark',
+        'Desde las 00:00',
+        '2026-12-25T00:00'
+      ],
 
-<!-- ===== FIN · HORARIO ESPECIAL ===== -->
-        </div>
+      [
+        '25 dic',
+        'Navidad',
+        '16:00 – 00:00',
+        '2026-12-26T00:00'
+      ],
 
+      [
+        '26 dic',
+        'San Esteban',
+        '12:00 – 00:00',
+        '2026-12-27T00:00'
+      ],
 
-        <div class="contact-block">
+      [
+        '31 dic',
+        'Nochevieja',
+        'Por confirmar',
+        '2027-01-01T00:00'
+      ],
 
-          <p class="section-eyebrow">
-            Síguenos
-          </p>
+      [
+        '1 ene',
+        'Año Nuevo',
+        '00:00 – 06:00',
+        '2027-01-01T06:00'
+      ],
 
-          <h2>
-            EL GALLO ONLINE
-          </h2>
+      [
+        '6 ene',
+        'Reyes Magos',
+        '12:00 – 00:00',
+        '2027-01-07T00:00'
+      ]
+
+    ];
+
+    let anterior = -1;
+
+    function actualizar() {
+
+      const ahora = Date.now();
+
+      const lista = turnos.filter(t =>
+        ahora < Date.parse(t[3] + ':00+01:00')
+      );
+
+      if (lista.length === anterior) return;
+
+      anterior = lista.length;
+
+      box.hidden = !lista.length;
+
+      const tabla = box.querySelector('ul');
+
+      tabla.style.setProperty(
+        '--filas',
+        Math.ceil(lista.length / 2)
+      );
+
+      tabla.innerHTML = lista.map(([dia, evento, hora]) =>
+
+        `<li>
+          <b>${dia}</b>
+          <span>${evento}</span>
+          <strong>${hora}</strong>
+        </li>`
+
+      ).join('');
+
+    }
+
+    actualizar();
+
+    setInterval(actualizar, 15000);
+
+    document.addEventListener(
+      'visibilitychange',
+      actualizar
+    );
+
+  })();
+  </script>
+
+  <!-- INFORMACIÓN DE CONTACTO -->
+
+  <div class="section-container contact-grid">
+
+    <div class="contact-block">
+
+      <p class="section-eyebrow">
+        CONTACTO
+      </p>
+
+      <h2>¿Nos llamas?</h2>
+
+      <p>
+        Calle Ejército Español, 22<br>
+        Candeleda · Ávila
+      </p>
+
+      <a class="eg-telefono"
+         href="tel:+34600141991"
+         aria-label="Llamar a Cervecería El Gallo">
+
+        <svg viewBox="0 0 24 24"
+             fill="currentColor"
+             aria-hidden="true">
+
+          <path d="M6.62 10.79a15.05 15.05 0 0 0
+          6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24
+          c1.12.37 2.33.56 3.58.56a1 1 0 0 1
+          1 1V20a1 1 0 0 1-1 1C10.61 21 3
+          13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0
+          0 1 1 1c0 1.25.19 2.46.56 3.59a1
+          1 0 0 1-.25 1.01z"/>
+
+        </svg>
+
+        600 14 19 91
+
+      </a>
+
+    </div>
+
+    <!-- HORARIO HABITUAL -->
+
+    <div class="contact-block">
+
+      <p class="section-eyebrow">
+        HORARIO HABITUAL
+      </p>
+
+      <h2>Te esperamos</h2>
+
+      <p>
+        De viernes a miércoles<br>
+        <strong class="eg-hora">
+          12:00 – 00:00 h
+        </strong>
+      </p>
+
+      <p class="eg-descanso">
+        Los jueves descansamos
+      </p>
+
+    </div>
+
+    <!-- REDES SOCIALES -->
+
+    <div class="contact-block">
+
+      <p class="section-eyebrow">
+        EL GALLO ONLINE
+      </p>
+
+      <h2>Seguimos en contacto</h2>
+
+      <p>
+        Síguenos, deja tu opinión<br>
+        o escríbenos por WhatsApp.
+      </p>
 
         <!-- ==================== REDES SOCIALES ==================== -->
 
