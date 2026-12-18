@@ -601,13 +601,71 @@ button {
   font-size: 14px;
 }
 
+/* ==================== REDES SOCIALES EL GALLO ==================== */
+
+#contacto .contact-block:has(.social-links) {
+  text-align: center;
+}
+
 .social-links {
   display: flex;
-  gap: 20px;
-  font-size: 13px;
-  font-weight: 800;
-  text-decoration: underline;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
 }
+
+.social-links a {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #292729;
+  color: #d98e78;
+  border: 1px solid #b77362;
+  text-decoration: none;
+  transition: background 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.social-links svg {
+  display: block;
+  width: 23px;
+  height: 23px;
+}
+
+.social-links a:hover {
+  background: #c77b67;
+  color: #292729;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(41, 39, 41, 0.25);
+}
+
+.social-links a:active {
+  transform: scale(0.94);
+}
+
+.social-links a:focus-visible {
+  outline: 2px solid #985342;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-links a {
+    transition: none;
+  }
+
+  .social-links a:hover,
+  .social-links a:active {
+    transform: none;
+  }
+}
+
+/* ==================== FIN REDES SOCIALES ==================== */
 
 .site-footer {
   background: #242225;
