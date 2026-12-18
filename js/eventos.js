@@ -82,20 +82,58 @@
         if (!pausa && !modal.open && !document.hidden && !panel.matches(':focus-within,:hover')) cambiar();
       },8000);
     }
+       // ===== INICIO · VIDEO AFTER DARK =====
+
     const clip = lista.find(e => e.video);
+
     if (!carta && clip && !movimiento.matches && !navigator.connection?.saveData) {
+
       const v = document.createElement('video');
-      v.loop = v.muted = v.playsInline = v.controls = true;
-      v.preload = 'none';
-      v.src = ruta + clip.video;
+
+      v.autoplay = true;
+      v.loop = true;
+      v.muted = true;
+      v.defaultMuted = true;
+      v.playsInline = true;
+      v.controls = true;
+      v.preload = 'auto';
+
+      v.setAttribute('autoplay', '');
+      v.setAttribute('muted', '');
+      v.setAttribute('playsinline', '');
+      v.setAttribute('webkit-playsinline', '');
+      v.setAttribute('loop', '');
+
       v.setAttribute('aria-label', clip.nombre);
+
+      v.src = ruta + clip.video;
+
       panel.querySelector('h2').after(v);
+
       v.onerror = () => v.remove();
-      const mirar = new IntersectionObserver(([entry], obs) => {
-        if (entry.isIntersecting) { v.play().catch(()=>{}); obs.disconnect(); }
+
+      const iniciarVideo = () => {
+        v.play().catch(() => {
+          v.controls = true;
+        });
+      };
+
+      v.addEventListener('canplay', iniciarVideo, {
+        once: true
       });
+
+      const mirar = new IntersectionObserver(([entry], obs) => {
+        if (entry.isIntersecting) {
+          iniciarVideo();
+          obs.disconnect();
+        }
+      });
+
       mirar.observe(v);
+
     }
+
+    // ===== FIN · VIDEO AFTER DARK =====
   }
   pintar();
   setInterval(pintar,15000);
