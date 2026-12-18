@@ -2089,3 +2089,227 @@ button {
 /* =====================================================
    FIN EL GALLO · CONTACTO Y HORARIOS
 ===================================================== */
+
+/* =====================================================
+   EL GALLO · BANNER NAVIDEÑO 2026
+===================================================== */
+
+.eg-navidad[hidden] {
+  display: none !important;
+}
+
+.eg-navidad {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+
+  width: 100%;
+  padding: 18px 0;
+
+  overflow: hidden;
+
+  background: linear-gradient(
+    108deg,
+    #edbd76,
+    #ffe5b6 45%,
+    #f6ce8b
+  );
+
+  color: #4b2517;
+  text-decoration: none;
+  cursor: pointer;
+
+  box-shadow:
+    inset 0 0 0 1px #cd9058;
+}
+
+/* DECORACIÓN NAVIDEÑA */
+
+.eg-rama {
+  position: absolute;
+  height: 100%;
+  width: auto;
+  top: 0;
+  pointer-events: none;
+}
+
+.eg-rama-izq {
+  left: 0;
+}
+
+.eg-rama-der {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+/* TÍTULO PRINCIPAL */
+
+.eg-navidad-titulo {
+  position: relative;
+  z-index: 1;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(20px, 2vw, 30px);
+  font-weight: 700;
+  line-height: 1.25;
+
+  color: #4b2517;
+  text-align: center;
+}
+
+/* BOTÓN HORARIOS ESPECIALES */
+
+.eg-navidad-boton {
+  position: relative;
+  z-index: 1;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background: #562820;
+  color: #fff0d6;
+
+  border-radius: 28px;
+  padding: 12px 19px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+.eg-navidad:hover .eg-navidad-boton {
+  background: #803527;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(80,34,25,0.22);
+}
+
+.eg-navidad:active .eg-navidad-boton {
+  transform: scale(0.97);
+}
+
+.eg-navidad:focus-visible {
+  outline: 3px solid #af4429;
+  outline-offset: -4px;
+}
+
+/* FLECHA ANIMADA */
+
+.eg-flecha {
+  display: inline-block;
+  font-size: 17px;
+  line-height: 1;
+  animation: eg-bajar 1.8s ease-in-out infinite;
+}
+
+@keyframes eg-bajar {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(3px);
+  }
+
+}
+
+/* DESPLAZAMIENTO SUAVE A LOS HORARIOS */
+
+html {
+  scroll-behavior: smooth;
+}
+
+#eg-fiestas {
+  scroll-margin-top: 12px;
+}
+
+/* =====================================================
+   ADAPTACIÓN TABLET Y MÓVIL
+===================================================== */
+
+@media (max-width: 950px) {
+
+  .eg-navidad {
+    flex-direction: column;
+    gap: 9px;
+    padding: 14px 0;
+    text-align: center;
+  }
+
+  .eg-rama {
+    height: 55px;
+    top: -3px;
+  }
+
+  .eg-rama-izq {
+    left: -32px;
+  }
+
+  .eg-rama-der {
+    right: -32px;
+  }
+
+  .eg-navidad-titulo {
+    max-width: 65%;
+    font-size: 20px;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+
+  .eg-navidad-boton {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  .eg-flecha {
+    font-size: 15px;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .eg-navidad-titulo {
+    font-size: 18px;
+  }
+
+  .eg-rama {
+    height: 46px;
+  }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .eg-flecha {
+    animation: none;
+  }
+
+  .eg-navidad-boton {
+    transition: none;
+  }
+
+}
+
+/* =====================================================
+   FIN BANNER NAVIDEÑO 2026
+===================================================== */
