@@ -5,7 +5,7 @@
   const eventos = [
     {
       activo: true, nombre: 'Tardeo de Nochebuena',
-      horario: '24 de diciembre · 12:00 – 20:00 h',
+      horario: '24 de diciembre · 16:00 – 20:00 h',
       detalle: 'Cervezas, vinos y copas · Pinchos y tapas especiales',
       desde: '2026-12-18T00:00:00+01:00', hasta: '2026-12-24T20:00:00+01:00',
       cartel: 'Tardeo_Nochebuena_QR.jpg'
