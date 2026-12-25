@@ -3,7 +3,7 @@
   BAR EL GALLO · CARTA DIGITAL
 
   PARA EDITAR UN PLATO:
-  1. Ve a su categoría (PARA PICAR, RACIONES, etc.).
+  1. Ve a su categoría (RACIONES, MONTADITOS, etc.).
   2. Dentro del <article class="menu-item"> correspondiente:
      - <h3> contiene el nombre.
      - <strong> contiene el precio.
@@ -16,29 +16,24 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Carta de Cervecería El Gallo en Candeleda. Tapas, raciones, especialidades, bebidas, vinos y copas.">
+    <meta name="description" content="Carta de Cervecería El Gallo en Candeleda. Raciones, especialidades, bebidas, vinos y copas.">
     <meta name="theme-color" content="#20140f">
     <title>Carta | Cervecería El Gallo</title>
 
-    
     <!-- =====================================================
      FAVICON
     ====================================================== -->
-
-<link rel="icon" type="image/png" sizes="16x16" href="assets/images/gallo_logo_16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/images/gallo_logo_32.png">
-<link rel="icon" type="image/png" sizes="64x64" href="assets/images/gallo_logo_64.png">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/images/gallo_touch_180.png">
-    
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/gallo_logo_16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/gallo_logo_32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/images/gallo_logo_64.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/gallo_touch_180.png">
     <link rel="stylesheet" href="css/styles.css">
 
     <!-- ===== INICIO · SISTEMA DE EVENTOS ===== -->
+    <link rel="stylesheet" href="css/eventos.css">
+    <script src="js/eventos.js" defer></script>
 
-<link rel="stylesheet" href="css/eventos.css">
-<script src="js/eventos.js" defer></script>
-
-<!-- ===== FIN · SISTEMA DE EVENTOS ===== -->
-    
+    <!-- ===== FIN · SISTEMA DE EVENTOS ===== -->
     <style>
     /* Mostrar las fotografías completas sin recortarlas */
 .menu-thumb img {
@@ -57,7 +52,6 @@
   <body class="carta-page">
 
     <!-- ==================== HEADER / NAVEGACIÓN ==================== -->
-    
     <header class="site-header" id="inicio">
       <div class="header-container">
         <a class="brand" href="index.html" aria-label="Cervecería El Gallo - Inicio">
@@ -89,7 +83,6 @@
     <main>
 
       <!-- ==================== PORTADA DE LA CARTA ==================== -->
-      
       <section class="carta-hero" id="carta">
         <div class="section-container carta-hero-inner">
           <div class="carta-hero-copy">
@@ -107,1136 +100,955 @@
         </div>
       </section>
 
-     <!-- =====================================================
+      <!-- =====================================================
      INICIO · EVENTOS CARTA DIGITAL
 ====================================================== -->
-
-<section
-  id="eventos"
-  aria-label="Eventos de El Gallo"
-  hidden>
+      <section id="eventos" aria-label="Eventos de El Gallo" hidden>
 </section>
 
-<!-- =====================================================
+      <!-- =====================================================
      FIN · EVENTOS CARTA DIGITAL
 ====================================================== -->
-      
+
       <!-- ==================== CATEGORÍAS DE LA CARTA ==================== -->
-      
       <nav class="category-nav" id="categorias" aria-label="Categorías de la carta">
-  <div class="section-container category-inner">
-    <a href="#para-picar">Tapas</a>
-    <a href="#raciones">Raciones</a>
-    <a href="#bocadillos">Entre Panes</a>
-    <a href="#bebidas">Bebidas</a>
-    <a href="#vinos">Vinos</a>
-    <a href="#copas">Copas</a>
-    <a href="#postres">Postres</a>
-  </div>
-</nav>
+        <div class="section-container category-inner">
+          <a href="#raciones">Raciones</a>
+          <a href="#bocadillos">Entre Panes</a>
+          <a href="#bebidas">Bebidas</a>
+          <a href="#vinos">Vinos</a>
+          <a href="#copas">Copas</a>
+          <a href="#postres">Postres</a>
+        </div>
+      </nav>
       <p class="sample-notice">SERVICIO DE COMIDAS · BEBIDAS · VINOS · COPAS</p>
 
-
-<!-- ==================== TAPAS ==================== -->
-
-<section class="menu-section" id="para-picar">
-  <div class="section-container">
-    <div class="menu-heading">
-      <span>01 / CARTA</span>
-      <div>
-        <p class="menu-kicker">Nuestra cocina</p>
-        <h2>TAPAS</h2>
-        <p>Tapas de nuestra selección para compartir y abrir el apetito.</p>
-      </div>
-    </div>
-    <div class="menu-grid">
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/boquerones.jpg" alt="Boquerones Vinagreta" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Boquerones Vinagreta</h3>
-            <strong>3,00 €</strong>
+      <!-- ==================== RACIONES ==================== -->
+      <section class="menu-section" id="raciones">
+        <div class="section-container">
+          <div class="menu-heading">
+            <span>02 / CARTA</span>
+            <div>
+              <p class="menu-kicker">Para compartir</p>
+              <h2>RACIONES</h2>
+              <p>Sabores para compartir, momentos para quedarse.</p>
+            </div>
           </div>
-          <p>Boquerones, en vinagre y sal.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🐟 Pescado</p>
-        </div>
-      </article>
+          <div class="menu-grid">
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/gambas_ajillo.jpg" alt="Gambas al Ajillo" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Gambas al Ajillo</h3>
-            <strong>3,50 €</strong>
-          </div>
-          <p>Gambas enteras, ajo, sal y perejil.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🦐 Crustáceos · 🌾 Cereales con gluten</p>
-        </div>
-      </article>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/orejas_plancha.jpg" alt="Orejas a la plancha" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Orejas a la plancha</h3>
+                  <strong>9,00 €</strong>
+                </div>
+                <p>Orejas troceadas, sal y ajo.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🧪 Dióxido de azufre y sulfitos</p>
+              </div>
+            </article>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/callos.jpg" alt="Callos" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Callos</h3>
-            <strong>3,00 €</strong>
-          </div>
-          <p>Callos en salsa.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🧪 Dióxido de azufre y sulfitos</p>
-        </div>
-      </article>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/gambas_ajillo.jpg" alt="Gambas al Ajillo" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Gambas al Ajillo</h3>
+                  <strong>7,00 €</strong>
+                </div>
+                <p>Gambas enteras, ajo, sal y perejil.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🦐 Crustáceos · 🌾 Cereales con gluten</p>
+              </div>
+            </article>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/t_moruno.jpg" alt="Pincho Moruno" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Pincho Moruno</h3>
-            <strong>3,00 €</strong>
-          </div>
-          <p>Carne de cerdo con aliños de la casa.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/callos.jpg" alt="Callos" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Callos</h3>
+                  <strong>7,00 €</strong>
+                </div>
+                <p>Callos en salsa.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🧪 Dióxido de azufre y sulfitos</p>
+              </div>
+            </article>
 
-<!-- ==================== RACIONES ==================== -->
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/t_moruno.jpg" alt="Dos pinchos morunos" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Pinchos morunos (2 unidades)</h3>
+                  <strong>6,00 €</strong>
+                </div>
+                <p>Carne de cerdo con aliños de la casa.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
+              </div>
+            </article>
 
-<section class="menu-section" id="raciones">
-  <div class="section-container">
-    <div class="menu-heading">
-      <span>02 / CARTA</span>
-      <div>
-        <p class="menu-kicker">Para compartir</p>
-        <h2>RACIONES</h2>
-        <p>Sabores para compartir, momentos para quedarse.</p>
-      </div>
-    </div>
-    <div class="menu-grid">
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/orejas_plancha.jpg" alt="Orejas a la plancha" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Orejas a la plancha</h3>
-            <strong>9,00 €</strong>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/castellana.jpg" alt="La Castellana" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>La Castellana</h3>
+                  <strong>10,00 €</strong>
+                </div>
+                <p>Jamón serrano y dos quesos.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🥛 Leche y derivados</p>
+              </div>
+            </article>
           </div>
-          <p>Orejas troceadas, sal y ajo.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🧪 Dióxido de azufre y sulfitos</p>
         </div>
-      </article>
-
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/gambas_ajillo.jpg" alt="Gambas al Ajillo" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Gambas al Ajillo</h3>
-            <strong>7,00 €</strong>
-          </div>
-          <p>Gambas enteras, ajo, sal y perejil.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🦐 Crustáceos · 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/callos.jpg" alt="Callos" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Callos</h3>
-            <strong>7,00 €</strong>
-          </div>
-          <p>Callos en salsa.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🧪 Dióxido de azufre y sulfitos</p>
-        </div>
-      </article>
-
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/t_moruno.jpg" alt="Pincho Moruno" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Pincho Moruno</h3>
-            <strong>6,00 €</strong>
-          </div>
-          <p>Carne de cerdo con aliños de la casa.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-      
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/castellana.jpg" alt="La Castellana" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>La Castellana</h3>
-            <strong>10,00 €</strong>
-          </div>
-          <p>Jamón serrano y dos quesos.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🥛 Leche y derivados</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+      </section>
 
       <!-- ==================== HAMBURGUESAS / PERRITOS / BOCADILLOS ==================== -->
-
-<section class="menu-section" id="bocadillos">
-  <div class="section-container">
-    <div class="menu-heading">
-      <span>03 / CARTA</span>
-      <div>
-        <p class="menu-kicker">Para comer bien</p>
-        <h2>ENTRE <em>PANES</em></h2>
-        <p>Hamburguesas, perritos, montaditos, bocadillos y tostadas para comer a gusto.</p>
-        <p style="color:#c77b67; font-size:0.95rem; font-weight:600;">
+      <section class="menu-section" id="bocadillos">
+        <div class="section-container">
+          <div class="menu-heading">
+            <span>03 / CARTA</span>
+            <div>
+              <p class="menu-kicker">Para comer bien</p>
+              <h2>ENTRE <em>PANES</em>
+              </h2>
+              <p>Hamburguesas, perritos, montaditos, bocadillos y tostadas para comer a gusto.</p>
+              <p style="color:#c77b67; font-size:0.95rem; font-weight:600;">
           🍟 Todas nuestras hamburguesas y perritos incluyen patatas fritas.
         </p>
-      </div>
-    </div>
-    <h3 class="menu-group-title menu-group-title--left">HAMBURGUESAS</h3>
-    <div class="menu-grid">
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/h_roquefort.jpg" alt="Roquefort" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Roquefort</h3>
-            <strong>10,00 €</strong>
+            </div>
           </div>
-          <p>Vacuno (200 g), salsa roquefort y champiñones.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
-        </div>
-      </article>
+          <h3 class="menu-group-title menu-group-title--left">HAMBURGUESAS</h3>
+          <div class="menu-grid">
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/h_suiza.jpg" alt="Elemental" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Elemental</h3>
-            <strong>10,00 €</strong>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/h_roquefort.jpg" alt="Roquefort" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Roquefort</h3>
+                  <strong>10,00 €</strong>
+                </div>
+                <p>Vacuno (200 g), salsa roquefort y champiñones.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/h_suiza.jpg" alt="Elemental" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Elemental</h3>
+                  <strong>10,00 €</strong>
+                </div>
+                <p>Vacuno (200 g), queso emmental y champiñones.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/h_americana.jpg" alt="Americana" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Americana</h3>
+                  <strong>10,00 €</strong>
+                </div>
+                <p>Vacuno (200 g), cheddar, bacon, tomate, lechuga y cebolla.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados · 🍳 Huevos</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/h_gallo.jpg" alt="El Gallo" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>El Gallo</h3>
+                  <strong>12,00 €</strong>
+                </div>
+                <p>Vacuno (200 g), jamón york, queso cheddar, huevo, lechuga y tomate  .</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados · 🍳 Huevos</p>
+              </div>
+            </article>
           </div>
-          <p>Vacuno (200 g), queso emmental y champiñones.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
-        </div>
-      </article>
+          <h3 class="menu-group-title menu-group-title--left">PERRITOS</h3>
+          <div class="menu-grid">
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/h_americana.jpg" alt="Americana" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Americana</h3>
-            <strong>10,00 €</strong>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/p_americano.jpg" alt="Americano" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Americano</h3>
+                  <strong>7,00 €</strong>
+                </div>
+                <p>Salchicha, cheddar, bacon y tres salsas.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/p_rustico.jpg" alt="Rústico" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Rústico</h3>
+                  <strong>6,50 €</strong>
+                </div>
+                <p>Salchicha, cebolla frita, repollo y tres salsas.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
+              </div>
+            </article>
           </div>
-          <p>Vacuno (200 g), cheddar, bacon, tomate, lechuga y cebolla.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados · 🍳 Huevos</p>
-        </div>
-      </article>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/h_gallo.jpg" alt="El Gallo" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>El Gallo</h3>
-            <strong>12,00 €</strong>
-          </div>
-          <p>Vacuno (200 g), jamón york, queso cheddar, huevo, lechuga y tomate  .</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados · 🍳 Huevos</p>
-        </div>
-      </article>
-    </div>
-
-    <h3 class="menu-group-title menu-group-title--left">PERRITOS</h3>
-    <div class="menu-grid">
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/p_americano.jpg" alt="Americano" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Americano</h3>
-            <strong>7,00 €</strong>
-          </div>
-          <p>Salchicha, cheddar, bacon y tres salsas.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
-        </div>
-      </article>
-
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/p_rustico.jpg" alt="Rústico" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Rústico</h3>
-            <strong>6,50 €</strong>
-          </div>
-          <p>Salchicha, cebolla frita, repollo y tres salsas.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-    </div>
-
- <!-- ==================== MONTADITOS ==================== -->
-
-    <h3 class="menu-group-title menu-group-title--left">
+          <!-- ==================== MONTADITOS ==================== -->
+          <h3 class="menu-group-title menu-group-title--left">
       MONTADITOS
       <span style="font-size:0.60em; font-weight:400;">
         (2 unidades)
       </span>
-    </h3>
+          </h3>
+          <div class="menu-grid">
 
-    <div class="menu-grid">
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/m_omega3.jpg" alt="Omega 3" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Omega 3</h3>
+                  <strong>3,50 €</strong>
+                </div>
+                <p>Salmón ahumado, cebolla picada y aceite de oliva.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🐟 Pescado</p>
+              </div>
+            </article>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/m_omega3.jpg" alt="Omega 3" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Omega 3</h3>
-            <strong>3,50 €</strong>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/m_quijote.jpg" alt="Don Quijote" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Don Quijote</h3>
+                  <strong>3,00 €</strong>
+                </div>
+                <p>Jamón serrano y queso manchego.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/m_sobra_man.jpg" alt="Mallorquina" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Mallorquina</h3>
+                  <strong>3,00 €</strong>
+                </div>
+                <p>Sobrasada y queso manchego.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/m_matrimonio.jpg" alt="Matrimonio" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Matrimonio</h3>
+                  <strong>3,50 €</strong>
+                </div>
+                <p>Boquerón, tomate rallado y anchoa.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🐟 Pescado</p>
+              </div>
+            </article>
           </div>
-          <p>Salmón ahumado, cebolla picada y aceite de oliva.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🐟 Pescado</p>
-        </div>
-      </article>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/m_quijote.jpg" alt="Don Quijote" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Don Quijote</h3>
-            <strong>3,00 €</strong>
+          <!-- ==================== BOCADILLOS ==================== -->
+          <h3 class="menu-group-title menu-group-title--left">BOCADILLOS</h3>
+          <div class="menu-grid">
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/b_campesino.jpg" alt="Campesino" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Campesino</h3>
+                  <strong>7,00 €</strong>
+                </div>
+                <p>Jamón serrano con tomate rallado.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/b_gallo.jpg" alt="Capricho" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Capricho</h3>
+                  <strong>8,00 €</strong>
+                </div>
+                <p>Jamón serrano, salsa de higos.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
+              </div>
+            </article>
           </div>
-          <p>Jamón serrano y queso manchego.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
-        </div>
-      </article>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/m_sobra_man.jpg" alt="Mallorquina" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Mallorquina</h3>
-            <strong>3,00 €</strong>
+          <!-- ==================== TOSTADAS ==================== -->
+          <h3 class="menu-group-title menu-group-title--left">TOSTADAS</h3>
+          <div class="menu-grid">
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/t_jamon.jpg" alt="Clásica" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Clásica</h3>
+                  <strong>3,50 €</strong>
+                </div>
+                <p>Jamón serrano, aceite de oliva y tomate.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/t_capricho.jpg" alt="Capricho" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Capricho</h3>
+                  <strong>3,50 €</strong>
+                </div>
+                <p>Jamón serrano, salsa de higos y rúcula.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/t_dulcinea.jpg" alt="Dulcinea" loading="lazy">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Dulcinea</h3>
+                  <strong>3,00 €</strong>
+                </div>
+                <p>Pan tostado con mermelada a elegir.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
+              </div>
+            </article>
+
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/t_americana.jpg" alt="La Americana" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Americana</h3>
+                  <strong>5,00 €</strong>
+                </div>
+                <p>Bacon, tortilla de huevo y queso cheddar.</p>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🍳 Huevos · 🥛 Leche y derivados</p>
+              </div>
+            </article>
           </div>
-          <p>Sobrasada y queso manchego.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados</p>
         </div>
-      </article>
+      </section>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/m_matrimonio.jpg" alt="Matrimonio" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Matrimonio</h3>
-            <strong>3,50 €</strong>
+      <!-- ==================== POSTRES ==================== -->
+      <section class="menu-section" id="postres">
+        <div class="section-container">
+          <div class="menu-heading">
+            <span>04 / CARTA</span>
+            <div>
+              <p class="menu-kicker">Algo dulce</p>
+              <h2>POSTRES</h2>
+              <p>Un toque dulce para terminar.</p>
+            </div>
           </div>
-          <p>Boquerón, tomate rallado y anchoa.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🐟 Pescado</p>
-        </div>
-      </article>
+          <div class="menu-grid">
 
-    </div>
-
-     <!-- ==================== BOCADILLOS ==================== -->
-    
-    <h3 class="menu-group-title menu-group-title--left">BOCADILLOS</h3>
-    <div class="menu-grid">
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/b_campesino.jpg" alt="Campesino" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Campesino</h3>
-            <strong>7,00 €</strong>
+            <article class="menu-item">
+              <div class="menu-thumb">
+                <img src="assets/images/p_postres.jpg" alt="Postre de la Casa" loading="lazy" onerror="this.style.visibility='hidden';">
+              </div>
+              <div class="menu-item-copy">
+                <div class="menu-item-head">
+                  <h3>Postre de la Casa</h3>
+                  <strong>3,00 €</strong>
+                </div>
+                <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados · 🍳 Huevos · Consultar según el postre disponible.</p>
+              </div>
+            </article>
           </div>
-          <p>Jamón serrano con tomate rallado.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
         </div>
-      </article>
+      </section>
 
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/b_gallo.jpg" alt="Capricho" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Capricho</h3>
-            <strong>8,00 €</strong>
-          </div>
-          <p>Jamón serrano, salsa de higos.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-    </div>
-
-     <!-- ==================== TOSTADAS ==================== -->
-    
-    <h3 class="menu-group-title menu-group-title--left">TOSTADAS</h3>
-    <div class="menu-grid">
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/t_jamon.jpg" alt="Clásica" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Clásica</h3>
-            <strong>3,50 €</strong>
-          </div>
-          <p>Jamón serrano, aceite de oliva y tomate.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/t_capricho.jpg" alt="Capricho" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Capricho</h3>
-            <strong>3,50 €</strong>
-          </div>
-          <p>Jamón serrano, salsa de higos y rúcula.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/t_dulcinea.jpg" alt="Dulcinea" loading="lazy">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Dulcinea</h3>
-            <strong>3,00 €</strong>
-          </div>
-          <p>Pan tostado con mermelada a elegir.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten</p>
-        </div>
-      </article>
-
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/t_americana.jpg" alt="La Americana" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Americana</h3>
-            <strong>5,00 €</strong>
-          </div>
-          <p>Bacon, tortilla de huevo y queso cheddar.</p>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🍳 Huevos · 🥛 Leche y derivados</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
- <!-- ==================== POSTRES ==================== -->
-
-<section class="menu-section" id="postres">
-  <div class="section-container">
-    <div class="menu-heading">
-      <span>04 / CARTA</span>
-      <div>
-        <p class="menu-kicker">Algo dulce</p>
-        <h2>POSTRES</h2>
-        <p>Un toque dulce para terminar.</p>
-      </div>
-    </div>
-
-    <div class="menu-grid">
-      <article class="menu-item">
-        <div class="menu-thumb">
-          <img src="assets/images/p_postres.jpg" alt="Postre de la Casa" loading="lazy" onerror="this.style.visibility='hidden';">
-        </div>
-        <div class="menu-item-copy">
-          <div class="menu-item-head">
-            <h3>Postre de la Casa</h3>
-            <strong>3,00 €</strong>
-          </div>
-          <p class="menu-allergens">Alérgenos identificados: 🌾 Cereales con gluten · 🥛 Leche y derivados · 🍳 Huevos · Consultar según el postre disponible.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-      
       <!-- ==================== BEBIDAS ==================== -->
+      <section class="menu-section wine-section" id="bebidas">
+        <div class="section-container">
+          <div class="menu-heading">
+            <span>05 / CARTA</span>
+            <div>
+              <p class="menu-kicker">Para acompañar</p>
+              <h2>NUESTRAS BEBIDAS</h2>
+              <p></p>
+            </div>
+          </div>
 
-<section class="menu-section wine-section" id="bebidas">
-  <div class="section-container">
-    <div class="menu-heading">
-      <span>05 / CARTA</span>
-      <div>
-        <p class="menu-kicker">Para acompañar</p>
-        <h2>NUESTRAS BEBIDAS</h2>
-        <p></p>
-      </div>
-    </div>
+          <!-- ==================== CERVEZAS ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/amstel.jpg" alt="Cervezas El Gallo" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Cervezas</em>
+              </h3>
+              <div class="wine-price">
+                <span>Caña Amstel de barril ⭐️</span>
+                <strong>1,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Caña Amstel Radler con Limon ⭐️</span>
+                <strong>1,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Jarrita Amstel de barril ⭐️</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Jarra ½ litro Amstel de barril ⭐️</span>
+                <strong>3,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Botellín Amstel 0,0 Rubia (20 cl) ⭐️</span>
+                <strong>1,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Botellín Amstel 0,0 Tostada (20 cl) ⭐️</span>
+                <strong>1,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Amstel Tercio 5.0⭐️</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Heineken Tercio⭐️</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Heineken 0.0 (20 cl)⭐️</span>
+                <strong>1,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Cruz Campo Tercio Especial⭐️</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Cruz Campo Tercio Especial Sin Gluten⭐️</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>18/70 Especial Tercio⭐️</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Cruz Campo (20 cl)⭐️</span>
+                <strong>1,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>El Aguila Sin Filtrar⭐️</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Botellín Mahou Clásica Verde (20 cl)</span>
+                <strong>1,80 €</strong>
+              </div>
+            </div>
+          </div>
 
-    <!-- ==================== CERVEZAS ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/amstel.jpg" alt="Cervezas El Gallo" loading="lazy">
-      </div>
+          <!-- ==================== CAFÉS Y CHOCOLATES ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/c_cafe.jpg" alt="Cafés y Chocolates El Gallo" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Cafés y Chocolates</em>
+              </h3>
+              <div class="wine-price">
+                <span>Espresso</span>
+                <strong>1,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Espresso Doble</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Café con Leche</span>
+                <strong>1,70 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Mocachino (Espresso, Leche y ColaCao)</span>
+                <strong>2,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>ColaCao</span>
+                <strong>2,20 €</strong>
+              </div>
+            </div>
+          </div>
 
-      <div class="wine-copy">
-        <h3><em>Cervezas</em></h3>
-
-        <div class="wine-price">
-          <span>Caña Amstel de barril ⭐️</span>
-          <strong>1,80 €</strong>
+          <!-- ==================== OTROS ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/fanta.jpg" alt="Refrescos, aguas, cafés y preparados El Gallo" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Otros</em>
+              </h3>
+              <div class="wine-price">
+                <span>Coca-Cola Original</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Coca-Cola Zero</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Fanta Naranja</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Fanta Limón</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Aquarius Limón</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Tónica sola</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Agua pequeña sin gas</span>
+                <strong>1,20 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Zumo de Naranja</span>
+                <strong>2,20 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Zumo de Piña</span>
+                <strong>2,20 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Tinto de Verano El Ladron con limon</span>
+                <strong>2,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Tinto de verano</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Tinto de verano especial (copa)</span>
+                <strong>3,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Tinto de verano (jarra de 1 litro)</span>
+                <strong>7,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Sangría El Gallo ⭐️ (jarra de 1 litro)</span>
+                <strong>9,50 €</strong>
+              </div>
+            </div>
+          </div>
         </div>
-
-        <div class="wine-price">
-          <span>Caña Amstel Radler con Limon ⭐️</span>
-          <strong>1,80 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>Jarrita Amstel de barril ⭐️</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Jarra ½ litro Amstel de barril ⭐️</span>
-          <strong>3,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Botellín Amstel 0,0 Rubia (20 cl) ⭐️</span>
-          <strong>1,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Botellín Amstel 0,0 Tostada (20 cl) ⭐️</span>
-          <strong>1,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Amstel Tercio 5.0⭐️</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Heineken Tercio⭐️</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Heineken 0.0 (20 cl)⭐️</span>
-          <strong>1,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Cruz Campo Tercio Especial⭐️</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Cruz Campo Tercio Especial Sin Gluten⭐️</span>
-          <strong>2,80 €</strong>
-        </div>        
-
-        <div class="wine-price">
-          <span>18/70 Especial Tercio⭐️</span>
-          <strong>3,00 €</strong>
-        </div> 
-        
-        <div class="wine-price">
-          <span>Cruz Campo (20 cl)⭐️</span>
-          <strong>1,80 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>El Aguila Sin Filtrar⭐️</span>
-          <strong>2,80 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>Botellín Mahou Clásica Verde (20 cl)</span>
-          <strong>1,80 €</strong>
-        </div>
-
-      </div>
-    </div>
-
-    
-    
-    <!-- ==================== CAFÉS Y CHOCOLATES ==================== -->
-
-    <div class="wine-feature">
-  <div class="wine-image">
-    <img src="assets/images/c_cafe.jpg" alt="Cafés y Chocolates El Gallo" loading="lazy">
-  </div>
-
-  <div class="wine-copy">
-    <h3><em>Cafés y Chocolates</em></h3>
-
-        <div class="wine-price">
-          <span>Espresso</span>
-          <strong>1,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Espresso Doble</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Café con Leche</span>
-          <strong>1,70 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Mocachino (Espresso, Leche y ColaCao)</span>
-          <strong>2,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>ColaCao</span>
-          <strong>2,20 €</strong>
-        </div>
-
-      </div>
-    </div>
-    
-    <!-- ==================== OTROS ==================== -->
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/fanta.jpg" alt="Refrescos, aguas, cafés y preparados El Gallo" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3><em>Otros</em></h3>
-
-        <div class="wine-price">
-          <span>Coca-Cola Original</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Coca-Cola Zero</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Fanta Naranja</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Fanta Limón</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Aquarius Limón</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Tónica sola</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Agua pequeña sin gas</span>
-          <strong>1,20 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Zumo de Naranja</span>
-          <strong>2,20 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Zumo de Piña</span>
-          <strong>2,20 €</strong>
-        </div>
-
-
-        <div class="wine-price">
-          <span>Tinto de Verano El Ladron con limon</span>
-          <strong>2,50 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>Tinto de verano</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Tinto de verano especial (copa)</span>
-          <strong>3,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Tinto de verano (jarra de 1 litro)</span>
-          <strong>7,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Sangría El Gallo ⭐️ (jarra de 1 litro)</span>
-          <strong>9,50 €</strong>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+      </section>
 
       <!-- ==================== VINOS ==================== -->
+      <section class="menu-section wine-section" id="vinos">
+        <div class="section-container">
+          <div class="menu-heading">
+            <span>07 / CARTA</span>
+            <div>
+              <p class="menu-kicker">Nuestra selección de</p>
+              <h2>VINOS</h2>
+              <p></p>
+            </div>
+          </div>
 
-<section class="menu-section wine-section" id="vinos">
-  <div class="section-container">
-
-    <div class="menu-heading">
-      <span>07 / CARTA</span>
-      <div>
-        <p class="menu-kicker">Nuestra selección de</p>
-        <h2>VINOS</h2>
-        <p></p>
-      </div>
-    </div>
-
-
-    <!-- ==================== VINOS TINTOS ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/protos_tinto.png" alt="Vinos tintos" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3>
+          <!-- ==================== VINOS TINTOS ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/protos_tinto.png" alt="Vinos tintos" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
           Vinos
           <em>Tintos</em>
-        </h3>
+              </h3>
+              <div class="wine-price">
+                <span>Protos Roble (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Protos Roble (botella)</span>
+                <strong>18,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Ramón Bilbao Crianza (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Ramón Bilbao Crianza (botella)</span>
+                <strong>18,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Castillo de Landa (copa)</span>
+                <strong>2,20 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Castillo de Landa (botella)</span>
+                <strong>16,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Vino de la Casa Aviador (copa)</span>
+                <strong>2,20 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Vino de la Casa Aviador (botella)</span>
+                <strong>16,00 €</strong>
+              </div>
+            </div>
+          </div>
 
-        <div class="wine-price">
-          <span>Protos Roble (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Protos Roble (botella)</span>
-          <strong>18,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Ramón Bilbao Crianza (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Ramón Bilbao Crianza (botella)</span>
-          <strong>18,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Castillo de Landa (copa)</span>
-          <strong>2,20 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Castillo de Landa (botella)</span>
-          <strong>16,00 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>Vino de la Casa Aviador (copa)</span>
-          <strong>2,20 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Vino de la Casa Aviador (botella)</span>
-          <strong>16,00 €</strong>
-        </div>
-        
-      </div>
-    </div>
-
-    <!-- ==================== VINOS BLANCOS ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/protos_blanco.png" alt="Vinos blancos" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3>
+          <!-- ==================== VINOS BLANCOS ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/protos_blanco.png" alt="Vinos blancos" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
           Vinos
           <em>Blancos</em>
-        </h3>
-
-        <div class="wine-price">
-          <span>Canto Real (copa)</span>
-          <strong>2,20 €</strong>
+              </h3>
+              <div class="wine-price">
+                <span>Canto Real (copa)</span>
+                <strong>2,20 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Canto Real (botella)</span>
+                <strong>16,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Ramón Bilbao Blanco (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Ramón Bilbao Blanco (botella)</span>
+                <strong>18,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Protos Blanco (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Protos Blanco (botella)</span>
+                <strong>18,00 €</strong>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
 
-        <div class="wine-price">
-          <span>Canto Real (botella)</span>
-          <strong>16,00 €</strong>
+      <!-- ==================== COPAS ==================== -->
+      <section class="menu-section wine-section" id="copas">
+        <div class="section-container">
+          <div class="menu-heading">
+            <span>08 / CARTA</span>
+            <div>
+              <p class="menu-kicker">Nuestra selección de</p>
+              <h2>COPAS</h2>
+              <p></p>
+            </div>
+          </div>
+
+          <!-- ==================== WHISKY ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/whisky.png" alt="Whisky" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Whisky</em>
+              </h3>
+              <div class="wine-price">
+                <span>DYC (combinado)</span>
+                <strong>5,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>DYC (solo)</span>
+                <strong>4,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Black &amp; White (combinado)</span>
+                <strong>4,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Black &amp; White (solo)</span>
+                <strong>4,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>JB (combinado)</span>
+                <strong>6,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>JB (solo)</span>
+                <strong>5,20 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Red Label (combinado)</span>
+                <strong>5,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Red Label (solo)</span>
+                <strong>4,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Black Label (combinado)</span>
+                <strong>9,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Black Label (solo)</span>
+                <strong>6,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Jack Daniel’s Gentleman Jack (solo)</span>
+                <strong>6,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Jack Daniel’s Gentleman Jack (combinado)</span>
+                <strong>9,00 €</strong>
+              </div>
+              <div class="drink-mixers">
+                <span>COMBINADO CON</span>
+                <p>Refresco o tónica · Al gusto.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== GINEBRA ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/ginebra.png" alt="Ginebra" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Ginebra</em>
+              </h3>
+              <div class="wine-price">
+                <span>Beefeater (combinado)</span>
+                <strong>6,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Beefeater (solo)</span>
+                <strong>5,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Seagram´s (combinado)</span>
+                <strong>6,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Seagram´s (solo)</span>
+                <strong>6,00 €</strong>
+              </div>
+              <div class="drink-mixers">
+                <span>COMBINADO CON</span>
+                <p>Refresco o tónica · Al gusto.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== VODKA ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/vodka.png" alt="Vodka" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Vodka</em>
+              </h3>
+              <div class="wine-price">
+                <span>Absolut (combinado)</span>
+                <strong>6,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Absolut (solo)</span>
+                <strong>5,00 €</strong>
+              </div>
+              <div class="drink-mixers">
+                <span>COMBINADO CON</span>
+                <p>Refresco o tónica · Al gusto.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== RON ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/ron.png" alt="Ron" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Ron</em>
+              </h3>
+              <div class="wine-price">
+                <span>Brugal (combinado)</span>
+                <strong>6,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Brugal (solo)</span>
+                <strong>5,20 €</strong>
+              </div>
+              <div class="drink-mixers">
+                <span>COMBINADO CON</span>
+                <p>Refresco o tónica · Al gusto.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== OTROS ==================== -->
+          <div class="wine-feature">
+            <div class="wine-image">
+              <img src="assets/images/copas_otros.png" alt="Otros" loading="lazy">
+            </div>
+            <div class="wine-copy">
+              <h3>
+                <em>Otros</em>
+              </h3>
+              <div class="wine-price">
+                <span>Vermut rojo (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Vermut blanco (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Baileys (copa)</span>
+                <strong>3,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Pacharán (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Anís (copa)</span>
+                <strong>2,80 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Crema de orujo (copa)</span>
+                <strong>3,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Chupito básico (DYC, anís,<br>crema de orujo, pacharán…)</span>
+                <strong>2,00 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Chupito especial (JB, Absolut, Beefeater…)</span>
+                <strong>2,50 €</strong>
+              </div>
+              <div class="wine-price">
+                <span>Chupito Black Label, Jack Daniel´s Gentleman Jack</span>
+                <strong>4,00 €</strong>
+              </div>
+            </div>
+          </div>
         </div>
-        
-        <div class="wine-price">
-          <span>Ramón Bilbao Blanco (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
+      </section>
 
-        <div class="wine-price">
-          <span>Ramón Bilbao Blanco (botella)</span>
-          <strong>18,00 €</strong>
-        </div>
-          
-        <div class="wine-price">
-          <span>Protos Blanco (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Protos Blanco (botella)</span>
-          <strong>18,00 €</strong>
-       </div>
-      </div>
-    </div>
-  </div>
-</section>
-      
-<!-- ==================== COPAS ==================== -->
-
-<section class="menu-section wine-section" id="copas">
-  <div class="section-container">
-    <div class="menu-heading">
-      <span>08 / CARTA</span>
-      <div>
-        <p class="menu-kicker">Nuestra selección de</p>
-        <h2>COPAS</h2>
-        <p></p>
-      </div>
-    </div>
-
-    <!-- ==================== WHISKY ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/whisky.png" alt="Whisky" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3><em>Whisky</em></h3>
-
-        <div class="wine-price">
-          <span>DYC (combinado)</span>
-          <strong>5,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>DYC (solo)</span>
-          <strong>4,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Black & White (combinado)</span>
-          <strong>4,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Black & White (solo)</span>
-          <strong>4,00 €</strong>
-        </div>        
-
-        <div class="wine-price">
-          <span>JB (combinado)</span>
-          <strong>6,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>JB (solo)</span>
-          <strong>5,20 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Red Label (combinado)</span>
-          <strong>5,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Red Label (solo)</span>
-          <strong>4,50 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>Black Label (combinado)</span>
-          <strong>9,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Black Label (solo)</span>
-          <strong>6,50 €</strong>
-        </div>      
-
-        <div class="wine-price">
-          <span>Jack Daniel’s Gentleman Jack (solo)</span>
-          <strong>6,50 €</strong>
-        </div>  
-
-        <div class="wine-price">
-           <span>Jack Daniel’s Gentleman Jack (combinado)</span>
-           <strong>9,00 €</strong>
-        </div>
-        
-        <div class="drink-mixers">
-          <span>COMBINADO CON</span>
-          <p>Refresco o tónica · Al gusto.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- ==================== GINEBRA ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/ginebra.png" alt="Ginebra" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3><em>Ginebra</em></h3>
-
-        <div class="wine-price">
-          <span>Beefeater (combinado)</span>
-          <strong>6,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Beefeater (solo)</span>
-          <strong>5,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Seagram´s (combinado)</span>
-          <strong>6,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Seagram´s (solo)</span>
-          <strong>6,00 €</strong>
-        </div>
-         
-        <div class="drink-mixers">
-          <span>COMBINADO CON</span>
-          <p>Refresco o tónica · Al gusto.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- ==================== VODKA ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/vodka.png" alt="Vodka" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3><em>Vodka</em></h3>
-
-
-        <div class="wine-price">
-          <span>Absolut (combinado)</span>
-          <strong>6,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Absolut (solo)</span>
-          <strong>5,00 €</strong>
-        </div>
-        
-        <div class="drink-mixers">
-          <span>COMBINADO CON</span>
-          <p>Refresco o tónica · Al gusto.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- ==================== RON ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/ron.png" alt="Ron" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3><em>Ron</em></h3>
-
-
-        <div class="wine-price">
-          <span>Brugal (combinado)</span>
-          <strong>6,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Brugal (solo)</span>
-          <strong>5,20 €</strong>
-        </div>        
-
-        <div class="drink-mixers">
-          <span>COMBINADO CON</span>
-          <p>Refresco o tónica · Al gusto.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- ==================== OTROS ==================== -->
-    
-    <div class="wine-feature">
-      <div class="wine-image">
-        <img src="assets/images/copas_otros.png" alt="Otros" loading="lazy">
-      </div>
-
-      <div class="wine-copy">
-        <h3><em>Otros</em></h3>
-
-        <div class="wine-price">
-          <span>Vermut rojo (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Vermut blanco (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>Baileys (copa)</span>
-          <strong>3,50 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Pacharán (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Anís (copa)</span>
-          <strong>2,80 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Crema de orujo (copa)</span>
-          <strong>3,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Chupito básico (DYC, anís,<br>crema de orujo, pacharán…)</span>
-          <strong>2,00 €</strong>
-        </div>
-
-        <div class="wine-price">
-          <span>Chupito especial (JB, Absolut, Beefeater…)</span>
-          <strong>2,50 €</strong>
-        </div>
-        
-        <div class="wine-price">
-          <span>Chupito Black Label, Jack Daniel´s Gentleman Jack</span>
-          <strong>4,00 €</strong>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-      
       <!-- ==================== INFORMACIÓN / ALÉRGENOS ==================== -->
-
       <section class="allergens" aria-labelledby="allergens-title">
         <div class="section-container">
           <p class="menu-kicker">Información para nuestros clientes</p>
           <h2 id="allergens-title">ALÉRGENOS</h2>
           <p class="allergens-intro">Esta es la leyenda de los alérgenos de la carta. La información de cada plato se completará tras comprobar las recetas y etiquetas de los productos. Si tiene alguna alergia o intolerancia, comuníquelo antes de pedir y consulte con nuestro personal.</p>
-
           <ul class="allergens-list">
-            <li><span aria-hidden="true">🌾</span> Cereales con gluten</li>
-            <li><span aria-hidden="true">🦐</span> Crustáceos</li>
-            <li><span aria-hidden="true">🍳</span> Huevos</li>
-            <li><span aria-hidden="true">🐟</span> Pescado</li>
-            <li><span aria-hidden="true">🥜</span> Cacahuetes</li>
-            <li><span aria-hidden="true">🫘</span> Soja</li>
-            <li><span aria-hidden="true">🥛</span> Leche y derivados</li>
-            <li><span aria-hidden="true">🌰</span> Frutos de cáscara</li>
-            <li><span aria-hidden="true">🌿</span> Apio</li>
-            <li><span aria-hidden="true">🟡</span> Mostaza</li>
-            <li><span aria-hidden="true">⚪</span> Sésamo</li>
-            <li><span aria-hidden="true">🧪</span> Dióxido de azufre y sulfitos</li>
-            <li><span aria-hidden="true">🌼</span> Altramuces</li>
-            <li><span aria-hidden="true">🐚</span> Moluscos</li>
+            <li>
+              <span aria-hidden="true">🌾</span> Cereales con gluten</li>
+            <li>
+              <span aria-hidden="true">🦐</span> Crustáceos</li>
+            <li>
+              <span aria-hidden="true">🍳</span> Huevos</li>
+            <li>
+              <span aria-hidden="true">🐟</span> Pescado</li>
+            <li>
+              <span aria-hidden="true">🥜</span> Cacahuetes</li>
+            <li>
+              <span aria-hidden="true">🫘</span> Soja</li>
+            <li>
+              <span aria-hidden="true">🥛</span> Leche y derivados</li>
+            <li>
+              <span aria-hidden="true">🌰</span> Frutos de cáscara</li>
+            <li>
+              <span aria-hidden="true">🌿</span> Apio</li>
+            <li>
+              <span aria-hidden="true">🟡</span> Mostaza</li>
+            <li>
+              <span aria-hidden="true">⚪</span> Sésamo</li>
+            <li>
+              <span aria-hidden="true">🧪</span> Dióxido de azufre y sulfitos</li>
+            <li>
+              <span aria-hidden="true">🌼</span> Altramuces</li>
+            <li>
+              <span aria-hidden="true">🐚</span> Moluscos</li>
           </ul>
         </div>
       </section>
     </main>
 
     <!-- ==================== FOOTER ==================== -->
-    
     <footer class="site-footer">
-  <div class="footer-container">
-    <img
-      src="assets/images/logo.png"
-      alt="Cervecería El Gallo"
-      class="footer-logo"
-      loading="lazy"
-    >
-
-    <p class="footer-name">CERVECERÍA EL GALLO</p>
-    <p>Tapas · Cervezas · Amigos</p>
-    <p>Candeleda · Ávila</p>
-
-    <p>
-      <a
-        href="mailto:candeledaelgallo@gmail.com"
-        style="color:#d7a865;text-decoration:underline;text-underline-offset:4px;"
-      >candeledaelgallo@gmail.com</a>
-    </p>
-
-    <p class="footer-copy">© 2026 Cervecería El Gallo. Todos los derechos reservados.</p>
-  </div>
-</footer>
-
+      <div class="footer-container">
+        <img src="assets/images/logo.png" alt="Cervecería El Gallo" class="footer-logo" loading="lazy">
+        <p class="footer-name">CERVECERÍA EL GALLO</p>
+        <p>Raciones · Cervezas · Amigos</p>
+        <p>Candeleda · Ávila</p>
+        <p>
+          <a href="mailto:candeledaelgallo@gmail.com" style="color:#d7a865;text-decoration:underline;text-underline-offset:4px;">candeledaelgallo@gmail.com</a>
+        </p>
+        <p class="footer-copy">© 2026 Cervecería El Gallo. Todos los derechos reservados.</p>
+      </div>
+    </footer>
     <script>
-      
+
       const burgerPhotos = document.querySelectorAll('.menu-thumb');
 
       const photoZoom = document.createElement('dialog');
@@ -1293,8 +1105,7 @@
       photoZoom.addEventListener('close', () => {
         if (lastPhotoOpened) lastPhotoOpened.focus();
       });
-      
+
     </script>
-    
-</body>
+  </body>
 </html>
