@@ -1,18 +1,34 @@
+/* ===== AEROLÍNEAS EL GALLO · PORTADA ===== */
 #eventos[hidden],#eventos [hidden],#horario-especial[hidden]{display:none}
-#eventos{background:#151215;color:#fff4e5;padding:30px 4%;text-align:center}
-#eventos h2{color:#f5d69c;font-size:clamp(23px,4vw,36px);margin:0 0 18px}
-#eventos video{display:block;width:min(100%,620px);aspect-ratio:16/9;margin:0 auto 20px;border-radius:12px}
+#eg-navidad.eg-vuelo{background:#0b1c31;color:#ffdc95;border-color:#bb9353}
+.eg-vuelo .eg-rama{display:none}
+.eg-vuelo .eg-navidad-titulo{color:#ffdc95}
+.eg-vuelo .eg-navidad-boton{background:#ffdc95;color:#142238}
+#eventos{scroll-margin-top:85px;background:radial-gradient(ellipse at top,#192b42,#0b101c 85%);color:#fff4e5;padding:30px 4%;text-align:center}
+#eventos h2{color:#f5d69c;font:700 clamp(26px,4vw,36px) Georgia,serif;margin:0 0 18px}
+.eg-pantalla{width:min(100%,620px);margin:0 auto 20px}
+#eventos video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#08172b}
 .eg-lista{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-.eg-lista button{display:flex;align-items:center;text-align:left;gap:14px;width:min(100%,460px);background:#292729;border:1px solid #916849;border-radius:12px;color:inherit;padding:12px;font:inherit;cursor:pointer}
-.eg-lista img{width:26%;aspect-ratio:4/5;border-radius:6px}
-.eg-lista span,.eg-lista small,.eg-lista b{display:block;font:15px/1.4 system-ui}
-.eg-lista strong{font:700 21px Georgia;color:#ffe0a2}
-.eg-lista small{font-size:13px;margin:6px 0}
-.eg-lista b,#horario-especial{color:#f7b19c}
-.carta-page #eventos{padding:12px}
-.carta-page #eventos h2,.carta-page .eg-lista small{display:none}
-.carta-page .eg-lista img{width:68px}
-.eg-controles button,.eg-modal button{background:#292729;color:#fff;border:1px solid #c77b67;border-radius:20px;margin:7px 4px 0;padding:7px 14px;cursor:pointer}
+.eg-lista button{box-sizing:border-box;display:flex;align-items:center;text-align:left;gap:14px;width:min(100%,460px);background:#10233b;border:1px solid #557595;border-radius:14px;color:#fff4df;padding:12px;font:inherit;cursor:pointer}
+.eg-lista .EG2026{background:#fff5e3;color:#421f1a;border-color:#dcad71}
+.eg-lista img{width:27%;height:auto;border-radius:6px;flex:none}
+.eg-lista span,.eg-lista small,.eg-lista em,.eg-lista b,.eg-lista strong{display:block}
+.eg-lista span{font:14px/1.35 system-ui}
+.eg-lista strong{font:700 22px/1.12 Georgia,serif;margin:5px 0}
+.eg-lista small,.eg-lista b{color:#ffcf80;font-weight:700}
+.eg-lista small{font-size:11px;letter-spacing:.06em}
+.eg-lista em{font-style:normal;font-weight:600;margin:6px 0}
+.eg-lista .EG2026 :is(small,b){color:#953521}
+.eg-lista button:hover,.eg-lista button:focus-visible{outline:2px solid #ffce86;outline-offset:3px}
+.eg-pantalla button,.eg-modal button{background:#12243a;color:#ffde9e;border:1px solid #cdab71;border-radius:24px;padding:9px 16px;cursor:pointer;margin-top:8px;font:600 14px system-ui}
 .eg-modal{margin:auto;padding:0;border:0;background:transparent;text-align:right;max-width:96vw;max-height:98vh}
 .eg-modal::backdrop{background:#000d}
-.eg-modal img{display:block;max-height:83vh;max-width:94vw;margin:6px auto}
+.eg-modal img{display:block;max-height:83vh;max-width:94vw;margin:6px auto;height:auto;width:auto}
+@media(max-width:480px){
+ .eg-lista button{padding:9px;gap:10px}
+ .eg-lista strong{font-size:19px}
+ .eg-lista span{font-size:13px}
+ .eg-lista small{font-size:10px}
+ #eventos{scroll-margin-top:70px}
+}
+#eventos .eg-cuenta{color:#f9deb1;margin:-8px 0 17px;font:600 15px/1.35 system-ui;font-variant-numeric:tabular-nums;letter-spacing:.04em}
