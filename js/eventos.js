@@ -30,41 +30,69 @@
     const caja = panel.querySelector('.eg-pantalla');
     const v = caja.querySelector('video');
     const sonido = caja.querySelector('button');
-    let visible = false, primerIntento = true, reanudar = false;
+    const manual = matchMedia('(prefers-reduced-motion: reduce)').matches || !!navigator.connection?.saveData;
+    let visible = !('IntersectionObserver' in window);
+    let arrancado = false, reanudar = false, pausaPropia = false;
+    v.defaultMuted = true;
+    v.muted = true;
     v.playsInline = true;
+    v.setAttribute('playsinline', '');
+    v.setAttribute('webkit-playsinline', '');
     v.controls = true;
-    v.preload = 'metadata';
-    v.onerror = () => { observador?.disconnect(); caja.remove(); };
-    v.src = ruta + 'EG2027.mp4';
-    v.onvolumechange = () => sonido.hidden = !v.muted;
+    v.autoplay = !manual;
+    v.preload = manual ? 'metadata' : 'auto';
+    sonido.hidden = false;
+    function iniciar() {
+      if (!visible || document.hidden || !v.isConnected || !v.paused ||
+          (manual && !reanudar) || (arrancado && !reanudar)) return;
+      v.play().catch(() => { sonido.hidden = false; });
+    }
+    function comprobar() {
+      if (visible && !document.hidden) { iniciar(); return; }
+      if (!v.paused && !v.ended) {
+        reanudar = pausaPropia = true;
+        v.pause();
+      }
+    }
+    const verPagina = () => comprobar();
+    document.addEventListener('visibilitychange', verPagina);
+    const vista = visible ? null : new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      comprobar();
+    }, {threshold:0});
+    observador = { disconnect() {
+      vista?.disconnect();
+      document.removeEventListener('visibilitychange', verPagina);
+    }};
+    v.onplaying = () => {
+      arrancado = true;
+      reanudar = false;
+      sonido.hidden = !v.muted;
+      if (document.hidden || (vista && !visible)) comprobar();
+    };
+    v.onpause = () => {
+      if (!pausaPropia && !v.ended && visible && !document.hidden) reanudar = false;
+      pausaPropia = false;
+    };
+    v.onvolumechange = () => sonido.hidden = !v.muted && !v.paused;
     sonido.onclick = () => {
       v.currentTime = 0;
       v.muted = false;
-      v.play().catch(() => sonido.hidden = false);
+      v.play().then(() => sonido.hidden = true).catch(() => {
+        v.muted = true;
+        sonido.hidden = false;
+      });
     };
     v.onended = () => {
       v.muted = true;
-      if (visible && !document.hidden) v.play().catch(()=>{});
+      sonido.hidden = false;
+      if (!manual) { reanudar = true; iniciar(); }
     };
-    const manual = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
-    if (!('IntersectionObserver' in window)) return;
-    observador = new IntersectionObserver(async ([e]) => {
-      visible = e.intersectionRatio >= 0.35;
-      if (!visible) {
-        if (!v.paused) { reanudar = true; v.pause(); }
-        return;
-      }
-      if (manual || (!primerIntento && !reanudar)) return;
-      primerIntento = reanudar = false;
-      try { await v.play(); }
-      catch (error) {
-        if (error.name !== 'NotAllowedError' || !visible) return;
-        v.muted = true;
-        sonido.hidden = false;
-        v.play().catch(()=>{});
-      }
-    }, {threshold:[0,0.35]});
-    observador.observe(v);
+    v.onerror = () => { vista?.disconnect(); caja.remove(); };
+    v.addEventListener('canplay', iniciar, {once:true});
+    v.src = ruta + 'EG2027.mp4';
+    if (vista) vista.observe(v);
+    else iniciar();
   }
 
   // ===== TARJETAS Y RETIRADA AUTOMÁTICA =====
