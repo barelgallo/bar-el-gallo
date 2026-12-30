@@ -205,7 +205,55 @@
     }
     panel.innerHTML = `<h2>Próximas salidas</h2><p class="eg-cuenta" role="timer"></p>
       <div class="eg-pantalla"><video aria-label="Aviso de embarque del vuelo EG 2027"></video>
-      <button type="button" hidden>Escuchar desde el inicio</button></div>
+      <style>
+  .eg-pantalla .eg-embarque {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(110deg, #dca642, #ffe5a0, #efb94e);
+    color: #07182c;
+    border: 1px solid #ffdc91;
+    border-radius: 35px;
+    padding: 14px 22px;
+    margin: 18px auto 8px;
+    font: 800 clamp(12px, 3.2vw, 16px)/1.3 system-ui;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    animation: egPulso 2s ease-in-out infinite;
+  }
+
+  .eg-pantalla .eg-embarque[hidden] {
+    display: none;
+  }
+
+  @keyframes egPulso {
+    0%, 100% {
+      box-shadow: 0 0 8px #ffcc7544;
+    }
+    50% {
+      box-shadow: 0 0 25px #ffcc75aa;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .eg-pantalla .eg-embarque {
+      animation: none;
+    }
+  }
+</style>
+
+<button type="button" class="eg-embarque" hidden>
+  <svg width="23" height="23" viewBox="0 0 24 24"
+       fill="none" stroke="currentColor"
+       stroke-width="2" stroke-linecap="round"
+       stroke-linejoin="round" aria-hidden="true">
+    <path d="M11 5L6 9H2V15H6L11 19Z"/>
+    <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+    <path d="M19 5a10 10 0 0 1 0 14"/>
+  </svg>
+  ESCUCHAR AVISO DE EMBARQUE
+</button></div>
       <div class="eg-lista"></div>`;
     cuenta();
     if (lista.includes(vuelos[1])) video();
