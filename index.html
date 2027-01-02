@@ -315,6 +315,141 @@
 
   <div class="section-container menu-container">
 
+<!-- ===== INICIO · NUEVA CARTA 2027 ===== -->
+
+<style>
+  .eg-nueva-carta {
+    grid-column: 1 / -1;
+    width: 100%;
+    box-sizing: border-box;
+    background: #f4eae3;
+    border: 1px solid #d9b895;
+    border-radius: 20px;
+    padding: 32px 20px;
+    margin-bottom: 24px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(48,38,38,.08);
+  }
+
+  .eg-nueva-marca {
+    color: #a4523d;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+  }
+
+  .eg-nueva-titulo {
+    font-family: Georgia, serif;
+    font-size: clamp(26px,4vw,44px);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #302626;
+  }
+
+  .eg-nueva-titulo span {
+    display: block;
+    color: #a4523d;
+  }
+
+  .eg-nueva-linea {
+    width: 100px;
+    height: 2px;
+    background: #c59a58;
+    margin: 20px auto;
+  }
+
+  .eg-nueva-fecha {
+    font: 700 clamp(21px,3vw,30px) Georgia,serif;
+    color: #302626;
+    margin-bottom: 14px;
+  }
+
+  .eg-nueva-texto {
+    color: #59443c;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 580px;
+    margin: 0 auto 22px;
+  }
+
+  .eg-nueva-pinchos {
+    display: inline-block;
+    background: #302626;
+    color: #ffda99;
+    padding: 16px 24px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .eg-nueva-carta.eg-visible {
+      animation: egCartaEntrada 1s ease-out both;
+    }
+
+    @keyframes egCartaEntrada {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  }
+</style>
+
+<div class="eg-nueva-carta">
+
+  <div class="eg-nueva-marca">
+    ✦ CERVECERÍA EL GALLO ✦
+  </div>
+
+  <div class="eg-nueva-titulo">
+    ESTAMOS COCINANDO
+    <span>ALGO NUEVO</span>
+  </div>
+
+  <div class="eg-nueva-linea"></div>
+
+  <div class="eg-nueva-fecha">
+    Nueva carta después de Reyes
+  </div>
+
+  <div class="eg-nueva-texto">
+    Estamos preparando nuevos sabores y nuevas
+    propuestas para comenzar el 2027 contigo.
+  </div>
+
+  <div class="eg-nueva-pinchos">
+    Mientras tanto, disfruta de nuestras
+    cervezas, vinos, copas y pinchos.
+  </div>
+
+</div>
+
+<script>
+(() => {
+  const aviso = document.querySelector('.eg-nueva-carta');
+
+  if (!aviso || !('IntersectionObserver' in window)) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) {
+      aviso.classList.add('eg-visible');
+      observer.disconnect();
+    }
+  }, { threshold: 0.15 });
+
+  observer.observe(aviso);
+})();
+</script>
+
+<!-- ===== FIN · NUEVA CARTA 2027 ===== -->
+    
     <div class="menu-intro">
 
       <p class="section-eyebrow">
